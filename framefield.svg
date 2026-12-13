@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="470" viewBox="0 0 780 470">
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V8" stroke="#a8ada0" stroke-width="1"/></pattern><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#72882b"/></marker></defs>
+<rect width="780" height="470" fill="#f3f4ed"/><rect x="1" y="1" width="778" height="468" fill="none" stroke="#bfc3b7"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#282d26">
+<text x="27" y="31" font-size="12" font-weight="bold" letter-spacing="2">MI / PDB–02 · ACOUSTIC SYSTEM</text>
+<text x="27" y="62" font-size="26" font-weight="bold">FrameField acoustic coupling</text>
+<path d="M27 79H753" stroke="#bfc3b7"/>
+<text x="29" y="115" font-size="13" letter-spacing="1.5">EXTERIOR</text>
+<text x="29" y="327" font-size="13" letter-spacing="1.5">ROOM BEYOND</text>
+<rect x="28" y="211" width="188" height="74" fill="url(#hatch)" stroke="#464d43"/><rect x="564" y="211" width="188" height="74" fill="url(#hatch)" stroke="#464d43"/>
+<path d="M216 208H269V291H216Z M511 208H564V291H511Z" fill="#d9dcd0" stroke="#464d43" stroke-width="2"/>
+<rect x="269" y="242" width="242" height="27" fill="#e1e2d9" stroke="#464d43" stroke-width="2"/><text x="390" y="259" font-size="12" text-anchor="middle">CLOSED DOOR</text>
+<rect x="218" y="186" width="49" height="21" rx="2" fill="#90aa41" stroke="#5d7127"/><rect x="210" y="131" width="65" height="56" rx="14" fill="#e2e4d8" stroke="#333a30" stroke-width="2"/><circle cx="242.5" cy="147" r="13" fill="#333a30"/>
+<path d="M275 155H325L344 136H482" stroke="#545c50" fill="none"/><text x="489" y="140" font-size="14">Portable Doorbell</text>
+<path d="M267 196H375L397 182H482" stroke="#545c50" fill="none"/><text x="489" y="186" font-size="14">Adhesive contact pad</text>
+<path d="M242 207V296" stroke="#72882b" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<path d="M221 309Q243 331 265 309 M207 326Q243 362 279 326 M191 343Q243 395 295 343 M175 360Q243 428 311 360" fill="none" stroke="#72882b" stroke-width="2.5"/>
+<path d="M305 350H386L410 326H482" stroke="#545c50" fill="none"/><text x="489" y="325" font-size="14">Proposed chime radiation</text><text x="489" y="345" font-size="13" fill="#656d60">via the coupled frame</text>
+<path d="M27 432H753" stroke="#bfc3b7"/><text x="27" y="452" font-size="12" fill="#656d60">CONCEPTUAL PROPAGATION PATH · NOT TO SCALE / NOT MEASURED</text>
+</g></svg>
