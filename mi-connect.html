@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MI Connect — RLV–05</title>
+<style>
+:root{--ink:#252924;--muted:#666b63;--bg:#eeeee9;--paper:#fbfbf7;--line:#dbded4;--lime:#c0e551;--deep:#343d29}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,select{font:inherit}button{cursor:pointer}button:focus-visible,select:focus-visible{outline:2px solid #536a00;outline-offset:3px}.shell{max-width:1440px;margin:auto;display:grid;grid-template-columns:235px minmax(0,1fr);min-height:100vh}.nav{position:sticky;top:0;height:100vh;padding:32px 22px;background:#262a25;color:#fafaf2;display:flex;flex-direction:column}.wordmark{font-size:23px;font-weight:650;letter-spacing:-.7px}.wordmark span{background:var(--lime);color:#29301d;font-weight:800;display:inline-grid;place-items:center;width:34px;height:34px;border-radius:4px;margin-right:8px}.nav small{display:block;color:#a8afa1;margin:7px 0 42px}.nav button{display:block;text-align:left;width:100%;border:0;background:transparent;color:#c5cabe;padding:13px 15px;border-radius:6px;margin-bottom:4px}.nav button.active{background:#414a37;color:#fff}.nav button.active:before{content:'●';color:var(--lime);margin-right:9px;font-size:10px}.nav button:not(.active):before{content:'○';color:#9ba191;margin-right:9px;font-size:10px}.nav footer{margin-top:auto;color:#adb3a6;font-size:12px}.main{padding:38px 44px 55px;min-width:0}.top{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:28px}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:1.6px;color:var(--muted);font-weight:650;margin-bottom:5px}h1{font-size:36px;font-weight:550;letter-spacing:-1.6px;line-height:1.15;margin:0}h2{font-size:18px;font-weight:650;letter-spacing:-.3px;margin:0 0 16px}h3{font-size:14px;margin:0}.sample{font-size:12px;color:#626957;border:1px solid #c9cdbf;padding:6px 11px;border-radius:20px;white-space:nowrap}.hero{background:var(--deep);color:#f5f6ef;min-height:218px;border-radius:12px;padding:27px 30px;display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center}.hero .eyebrow{color:#c3ccb6}.hero .state{display:flex;align-items:center;gap:9px;font-size:27px;line-height:1.1;letter-spacing:-.8px;font-weight:550;margin:12px 0}.dot{width:12px;height:12px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 5px #c0e52f26;display:inline-block;flex-shrink:0}.dot.light{background:#f4c778;box-shadow:0 0 0 5px #f4c77833}.hero p{margin:0;color:#c2cbb8}.device-visual{margin:auto;position:relative;width:158px;height:98px;background:linear-gradient(140deg,#f7f6ec,#d9dbcc);border-radius:16px;box-shadow:0 13px 0 #b8bbae,0 28px 30px #1a211960;transform:rotate(-8deg);color:#5d6457}.device-visual:before{content:'';position:absolute;top:18px;left:18px;border:3px solid #8a8d7e;background:radial-gradient(circle,#777c70,#292e27 68%);width:19px;height:19px;border-radius:50%}.device-visual:after{content:'';position:absolute;top:25px;left:49px;width:6px;height:6px;background:#b8e63e;border-radius:50%;box-shadow:0 0 6px #b8e63e}.device-visual span{position:absolute;font-size:9px;font-weight:700;bottom:15px;left:18px;letter-spacing:.5px}.port{position:absolute;bottom:-8px;left:65px;width:22px;height:5px;background:#494d43;border-radius:4px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:22px}.metric{font-size:32px;line-height:1.2;font-weight:600;letter-spacing:-1px;margin:9px 0 3px}.muted{color:var(--muted);font-size:13px}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}.bargrid{display:grid;grid-template-columns:repeat(7,1fr);align-items:end;gap:12px;height:150px;padding:12px 2px 0;border-bottom:1px solid var(--line)}.barcol{height:100%;display:flex;flex-direction:column;justify-content:end;align-items:center;gap:3px}.bar{width:100%;max-width:37px;min-height:4px;background:#cfd7bf;border-radius:4px 4px 0 0}.barcol:last-child .bar{background:#a9c92e}.bar-labels{display:grid;grid-template-columns:repeat(7,1fr);gap:12px;text-align:center;color:var(--muted);font-size:11px;padding-top:7px}.val{font-size:12px;color:var(--muted)}.event{display:flex;gap:13px;align-items:center;justify-content:space-between;padding:12px 0;border-top:1px solid var(--line)}.event .check{width:27px;height:27px;border-radius:50%;display:grid;place-items:center;background:#e5efcc;color:#3d5520;flex-shrink:0}.event .label{flex:1;font-size:13px;font-weight:600}.event .time{font-size:12px;color:var(--muted);white-space:nowrap}.demo{margin-top:16px;display:flex;justify-content:space-between;align-items:center;gap:12px}.demo p{margin:0;font-size:13px;color:var(--muted)}.primary{background:var(--deep);color:white;border:0;border-radius:6px;padding:12px 15px;font-weight:600;white-space:nowrap}.secondary{background:var(--paper);border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:10px 14px;white-space:nowrap}.controls{display:flex;gap:8px;flex-wrap:wrap}.notice{position:fixed;right:24px;bottom:24px;background:#fff;border:1px solid var(--line);box-shadow:0 12px 36px #2630212a;border-radius:11px;padding:16px 18px;max-width:380px;z-index:5;display:none}.notice.visible{display:block}.notice .eyebrow{margin-bottom:6px}.notice p{margin:4px 0 0;font-size:13px;color:var(--muted)}.notice button{float:right;border:0;background:none;color:var(--muted);font-size:19px}.hidden{display:none!important}.subheading{margin-bottom:18px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:13px 10px;border-bottom:1px solid var(--line)}th{font-size:12px;color:var(--muted);font-weight:600}.filter{display:flex;align-items:center;gap:8px;margin-bottom:15px}.filter select{background:#fff;border:1px solid var(--line);padding:8px;border-radius:5px}.device-row{display:flex;gap:20px;align-items:center;flex-wrap:wrap}.device-row .device-visual{transform:none;margin:20px}.details{flex:1;min-width:180px}.details dl{margin:0}.details dt{color:var(--muted);font-size:12px;margin-top:12px}.details dd{margin:2px 0;font-weight:600}.member{display:flex;align-items:center;gap:14px;padding:16px 0;border-top:1px solid var(--line)}.avatar{width:39px;height:39px;border-radius:50%;display:grid;place-items:center;background:#e6eadb;font-weight:650}.member p{margin:0}.member .status{margin-left:auto;color:#50623b;font-size:12px}.footnote{margin:18px 0 0;font-size:12px;color:var(--muted)}@media(max-width:850px){.shell{grid-template-columns:175px minmax(0,1fr)}.main{padding:25px 22px}.nav{padding:24px 12px}.twocol{grid-template-columns:1fr}.grid{gap:9px}.card{padding:16px}.metric{font-size:28px}}@media(max-width:620px){.shell{display:block}.nav{height:auto;position:relative;padding:16px 18px;display:block}.nav small,.nav footer{display:none}.navmenu{display:flex;gap:4px;margin-top:13px;overflow-x:auto}.nav button{text-align:center;width:auto;flex:1;padding:9px 7px;font-size:12px;white-space:nowrap;margin:0}.nav button:before{display:none}.main{padding:24px 14px}h1{font-size:29px}.top{gap:8px}.sample{font-size:10px;padding:5px 8px}.hero{padding:22px 18px;grid-template-columns:1.2fr .8fr;min-height:190px}.hero .state{font-size:21px}.hero p{font-size:12px}.device-visual{width:106px;height:67px;border-radius:11px}.device-visual:before{top:12px;left:12px;width:14px;height:14px}.device-visual:after{top:17px;left:34px}.device-visual span{font-size:7px;left:12px;bottom:9px}.port{left:43px;bottom:-8px;width:18px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid .card:last-child{grid-column:span 2}.metric{font-size:27px}.demo{display:block}.controls{margin-top:14px}.primary,.secondary{padding:10px;font-size:13px}.notice{left:14px;right:14px;bottom:14px}.member .status{font-size:11px}.device-row .device-visual{margin:10px 20px 20px}}
+/* MI Connect — revision 01: shared Marginal Industries design tokens.
+   Core tokens and type stack copied from MI website v8, not approximated. */
+:root{--ink:#252923;--paper:#f5f4f0;--muted:#62675e;--line:#d5d6cd;--accent:#d0ed45;--lime:var(--accent);--deep:var(--ink);--bg:var(--paper);--surface:#fbfaf7;--panel:#e8e9e1;--data:#a4b867;--data-light:#dce1ce;--alert:#f4c778}
+body{font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.55;background:var(--paper);color:var(--ink)}
+.shell{max-width:1600px;grid-template-columns:235px minmax(0,1fr)}
+.nav{background:var(--surface);color:var(--ink);border-right:1px solid var(--line);padding:30px 18px}
+.wordmark{display:flex;align-items:center;gap:10px;font-size:24px;line-height:.96;font-weight:700;letter-spacing:-1.3px;white-space:nowrap}
+.wordmark .mi-mark{flex:none;width:43px;height:43px;display:block}
+.wordmark .mi-name{display:block;width:auto;height:auto;background:none;color:var(--ink);border-radius:0;margin:0;font:inherit;letter-spacing:inherit}
+.nav small{display:block;margin:10px 0 34px 3px;color:var(--muted);font-size:11px;font-weight:700;letter-spacing:1.05px;text-transform:uppercase}
+.nav button{color:var(--muted);background:transparent;border-radius:4px;padding:13px 15px;font-weight:600;transition:background .15s,color .15s}
+.nav button.active{background:var(--accent);color:var(--ink)}
+.nav button:hover:not(.active){background:var(--panel);color:var(--ink)}
+.nav button:before,.nav button.active:before,.nav button:not(.active):before{content:'';display:inline-block;width:7px;height:7px;margin:0 10px 2px 0;border:1px solid #989e90;background:transparent;border-radius:0}
+.nav button.active:before{border-color:var(--ink);background:var(--ink)}
+.nav footer{border-top:1px solid var(--line);padding:15px 3px 0;color:var(--muted);font-size:12px;line-height:1.5}
+.main{padding:42px clamp(22px,4vw,55px) 55px}
+.top{border-bottom:1px solid var(--line);padding-bottom:25px;margin-bottom:25px}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:1.2px;line-height:1.4;color:var(--muted)}
+h1{font-size:clamp(34px,4vw,48px);font-weight:600;letter-spacing:-.065em;line-height:1}
+h2{font-size:19px;font-weight:600;letter-spacing:-.035em}
+h3{font-weight:600}
+.sample{border:1px solid var(--line);border-radius:3px;color:var(--muted);font-size:11px}
+.hero{background:var(--ink);border:1px solid var(--ink);border-radius:8px;color:var(--paper)}
+.hero .eyebrow{color:#c9cdc1}
+.hero .state{font-size:30px;font-weight:600;letter-spacing:-.045em;line-height:1.12}
+.hero p{color:#c9cdc1}
+.dot{background:var(--accent);box-shadow:0 0 0 4px #d0ed4526}
+.dot.light{background:var(--alert);box-shadow:0 0 0 4px #f4c77833}
+.device-visual{background:linear-gradient(140deg,#f5f4f0,#dbd9cc);color:#54584e;box-shadow:0 9px 0 #b6b7a9,0 23px 26px #0005}
+.device-visual:after{background:var(--accent);box-shadow:0 0 5px var(--accent)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px}
+.metric{font-size:35px;font-weight:600;letter-spacing:-.055em;font-variant-numeric:tabular-nums}
+.bar{background:var(--data-light);border-radius:3px 3px 0 0}
+.barcol:last-child .bar{background:var(--accent)}
+.val,.event .time{font-variant-numeric:tabular-nums}
+.event .check{background:#e8edcf;color:#43502a}
+.primary{background:var(--accent);color:var(--ink);border:1px solid var(--accent);border-radius:4px;font-weight:700}
+.primary:hover{background:#d9f36c;border-color:#a6be29}
+.secondary{background:var(--surface);border:1px solid var(--line);color:var(--ink);border-radius:4px;font-weight:600}
+.secondary:hover{border-color:var(--ink)}
+.notice{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:6px;box-shadow:0 12px 36px #25292324}
+.filter select{background:var(--surface)}
+.avatar{background:var(--panel);color:var(--ink)}
+.member .status{color:#43502a}
+button:focus-visible,select:focus-visible{outline:3px solid #788d12;outline-offset:3px}
+@media(max-width:850px){.shell{grid-template-columns:175px minmax(0,1fr)}.nav{padding:24px 12px}.wordmark{gap:6px;font-size:20px}.wordmark .mi-mark{width:37px;height:37px}.nav small{font-size:10px;letter-spacing:.6px}.nav button{padding:11px 9px}.main{padding:25px 22px}.metric{font-size:30px}}
+@media(max-width:620px){.shell{display:block}.nav{padding:14px 14px 10px;border-right:0;border-bottom:1px solid var(--line);background:var(--paper)}.nav small,.nav footer{display:none}.wordmark{font-size:23px}.wordmark .mi-mark{width:39px;height:39px}.navmenu{gap:4px;margin-top:12px}.nav button{padding:10px 7px;min-height:40px;font-size:12px}.nav button:before,.nav button.active:before,.nav button:not(.active):before{display:none}.main{padding:24px 14px}.top{padding-bottom:16px;margin-bottom:16px}.sample{font-size:10px;padding:4px 6px}.hero .state{font-size:21px}.hero .eyebrow{font-size:10px}.hero{padding:22px 18px}.metric{font-size:28px}.primary,.secondary{padding:10px;font-size:13px}}
+@media(prefers-reduced-motion:reduce){.nav button{transition:none}}
+
+
+/* Revision 02 · photographic RLV–05 dashboard banner */
+.hero{position:relative;overflow:hidden;isolation:isolate;grid-template-columns:1fr;min-height:235px}
+.hero>div:first-child{position:relative;z-index:2;max-width:53%}
+.hero-photo{position:absolute;inset:0 0 0 auto;width:70%;height:100%;object-fit:cover;object-position:82% 50%;z-index:0}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#252923 0%,#252923 32%,#252923d9 42%,#25292300 65%);z-index:1;pointer-events:none}
+@media(max-width:850px){.hero>div:first-child{max-width:58%}.hero-photo{width:75%;object-position:83% center}.hero::after{background:linear-gradient(90deg,#252923 0%,#252923 28%,#252923d9 44%,#25292300 69%)}}
+@media(max-width:620px){.hero{display:flex;flex-direction:column;align-items:stretch;gap:14px;min-height:0;padding:20px 18px 0}.hero>div:first-child{max-width:none}.hero-photo{position:relative;inset:auto;width:calc(100% + 36px);max-width:none;height:auto;aspect-ratio:2/1;object-fit:cover;margin:0 -18px;display:block}.hero::after{display:none}}
+
+.catalogue-return{color:var(--ink);font-weight:700;display:inline-block;margin-bottom:12px}.catalogue-return:hover{text-decoration:underline}
+
+.mobile-return{display:none;color:var(--ink)}@media(max-width:620px){.mobile-return{display:block;font-size:12px;margin:9px 0 0;text-decoration:underline;text-underline-offset:2px}}
+
+/* v9.1: responsive duration and explicit demo audio state. */
+.duration-metric{font-size:clamp(20px,2.4vw,30px);letter-spacing:-.05em;white-space:nowrap}
+.demo{flex-wrap:wrap}.demo #audio-status{width:100%;margin-top:0;font-size:12px;min-height:18px}
+.device-photo{width:min(270px,100%);height:auto;max-height:200px;object-fit:contain;display:block;border-radius:4px}
+.mobile-links{display:none}.notice{max-width:min(380px,calc(100vw - 28px))}
+@media(max-width:620px){.duration-metric{font-size:clamp(17px,5vw,25px)}.mobile-links{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:8px;font-size:12px}.mobile-links .mobile-return{margin:0}.mobile-links a{color:var(--ink)}.demo #audio-status{margin-top:8px}.device-photo{width:100%;max-height:210px}.event .time{font-size:11px}}
+</style></head>
+<body><div class="shell"><aside class="nav"><div class="wordmark"><svg class="mi-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><path fill="#252923" d="M4 4h56v56H4z"/><path fill="#f3f2ee" d="M13 46V18h7l12 15 12-15h7v28h-8V30L32 44 21 30v16z"/><path fill="#d0ed45" d="M49 49h7v7h-7z"/></svg><span class="mi-name">MI Connect.</span></div><small>Marginal Industries</small><nav class="navmenu" aria-label="Main navigation"><button data-view="overview" class="active">Overview</button><button data-view="history">History</button><button data-view="devices">Devices</button><button data-view="household">Household</button></nav><div class="mobile-links"><a class="mobile-return" href="rlv-05.html#connect">Back to RLV–05 ↗</a><a href="index.html#products">Collection ↗</a></div><footer><a class="catalogue-return" href="rlv-05.html#connect">Back to RLV–05 ↗</a><br><a class="catalogue-return" href="index.html#products">Collection ↗</a><br>Marginal Industries<br>A little more than necessary.</footer></aside><main class="main">
+<header class="top"><div><div class="eyebrow">My home</div><h1 id="page-title">Overview</h1></div><span class="sample">Interactive concept · sample data</span></header>
+<section id="overview" class="view"><div class="hero"><div><div class="eyebrow">Kitchen refrigerator · RLV–05</div><div class="state"><i class="dot" id="state-dot"></i><span id="current-state">Darkness confirmed</span></div><p id="status-time">Last verified today at 14:32:07</p><p style="margin-top:12px;font-size:12px">DarkState™ optical verification</p></div><img class="hero-photo" alt="RLV–05 refrigerator light verifier on a charcoal industrial studio surface" src="rlv.webp"></div>
+<div class="grid"><div class="card"><div class="eyebrow">Today</div><div class="metric" id="today-count">8</div><div class="muted">Verified transitions</div></div><div class="card"><div class="eyebrow">Today</div><div class="metric duration-metric" id="dark-time">—</div><div class="muted">Recorded darkness</div></div><div class="card"><div class="eyebrow">Device</div><div class="metric">82%</div><div class="muted">Battery · Wi-Fi connected</div></div></div>
+<div class="twocol"><div class="card"><h2>Verification activity</h2><div class="muted" id="week-total">63 confirmations in the last 7 days</div><div class="bargrid" id="bars" aria-label="Daily verification counts"></div><div class="bar-labels"><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span><span>Mon</span></div></div><div class="card"><h2>Recent confirmations</h2><div id="recent"></div><button class="secondary" style="margin-top:12px" data-view="history">View history</button></div></div>
+<div class="card demo"><div><h2 style="margin:0 0 4px">Try a verification</h2><p>Open and close the simulated refrigerator. Each confirmed transition queues the full assurance signal.</p></div><div class="controls"><button class="primary" id="simulate">Open refrigerator</button><button class="secondary" id="sound">Preview alert</button></div><p id="audio-status" role="status" aria-live="polite"></p></div></section>
+<section id="history" class="view hidden"><div class="card"><h2>Darkness verification history</h2><div class="filter"><label for="period">Period</label><select id="period"><option value="all">Last 7 days</option><option value="today">Today</option></select></div><div class="tablewrap"><table><thead><tr><th>Time</th><th>Device</th><th>Verification</th><th>Delivery</th></tr></thead><tbody id="history-body"></tbody></table></div></div></section>
+<section id="devices" class="view hidden"><div class="card"><h2>Kitchen refrigerator</h2><div class="device-row"><img class="device-photo" src="rlv.webp" alt="Approved RLV–05 product photograph"/><div class="details"><dl><dt>Product</dt><dd>Refrigerator Light Verifier · RLV–05</dd><dt>Connection</dt><dd>Wi-Fi · Connected</dd><dt>Battery</dt><dd>82%</dd><dt>Charging</dt><dd>USB-C / compatible wireless pad / APR–04 charging zone</dd><dt>Mounting</dt><dd>Magnetic rear attachment</dd><dt>Optical state</dt><dd id="device-state">Darkness confirmed</dd></dl></div></div></div><p class="footnote">Browser simulation — no actual Wi-Fi device, cloud account or native application is connected. Future MI product families can be added to the platform. This concept demonstrates RLV–05 only.</p></section>
+<section id="household" class="view hidden"><div class="card"><h2>Confirmation recipients</h2><p class="muted">Every independently verified transition is delivered to all registered household members.</p><div class="member"><div class="avatar">A</div><div><h3>Alex Morgan</h3><p class="muted">Household administrator</p></div><span class="status">Receiving</span></div><div class="member"><div class="avatar">J</div><div><h3>Jamie Morgan</h3><p class="muted">Household member</p></div><span class="status">Receiving</span></div></div><p class="footnote">Sample household. A real operating system's notification permissions would always apply.</p></section>
+</main></div><aside class="notice" id="notice" role="status" aria-live="polite"><button id="dismiss" aria-label="Dismiss this demo notification">×</button><div class="eyebrow">MI Connect · RLV–05</div><strong>Refrigerator light extinguished.</strong><p id="notice-text">Darkness independently verified.</p><p id="notice-delivery">Confirmation dispatched to 2 household members.</p></aside>
+<script>
+/* MI Connect v9.1 — local concept simulator, not a connected cloud application.
+   The transition ledger is the sole source of verified duration, event counts,
+   history and status. Audio is an independent ordered delivery queue. */
+(() => {
+'use strict';
+const $=id=>document.getElementById(id);
+const clock=()=>Date.now();
+const startOfDay=(ms,offset=0)=>{const d=new Date(ms);d.setHours(0,0,0,0);d.setDate(d.getDate()+offset);return +d};
+const fmtTime=ms=>new Date(ms).toLocaleTimeString('en-GB',{hour12:false});
+const dayLabel=ms=>new Date(ms).toLocaleDateString('en-GB',{weekday:'short'});
+const dateLabel=(ms,now)=>startOfDay(ms)===startOfDay(now)?'Today':startOfDay(ms)===startOfDay(now,-1)?'Yesterday':new Date(ms).toLocaleDateString('en-GB',{day:'numeric',month:'short'});
+const household={id:'household-demo',members:[{id:'alex',name:'Alex Morgan'},{id:'jamie',name:'Jamie Morgan'}]};
+const device={id:'rlv-kitchen',type:'RLV-05',label:'Kitchen refrigerator',capabilities:['optical-verification','household-distribution']};
+let serial=0;
+const ledger=[];
+function transition(at,state,sample=false) {
+ const event={id:'rlv-'+(++serial),householdId:household.id,deviceId:device.id,type:state==='dark'?'darkness.confirmed':'light.detected',state,at,receivedAt:at,sample,recipients:state==='dark'?household.members.map(m=>m.id):[]};
+ ledger.push(event);return event;
+}
+// Sample transitions, never in the future. Dark intervals begin only at a
+// recorded dark transition, and end at the next recorded bright transition.
+const initial=clock(), sampleCounts=[9,7,10,8,11,10,8];
+for(let idx=0;idx<7;idx++){
+ const from=startOfDay(initial,idx-6),to=idx===6?initial:startOfDay(initial,idx-5);
+ const span=to-from,n=idx===6?Math.max(1,Math.min(8,Math.floor(span/60000))):sampleCounts[idx];
+ for(let k=0;k<n;k++){
+   const segment=span/n, dark=Math.floor(from+k*segment+segment*.15);
+   const light=Math.floor(from+k*segment+segment*.94);
+   if(k===0)transition(Math.max(from,dark-1000),'bright',true);
+   transition(dark,'dark',true);
+   if(idx!==6||k!==n-1) transition(light,'bright',true);
+ }
+}
+let bright=false, activeView='overview';
+const countEvents=(now=clock())=>ledger.filter(e=>e.state==='dark'&&e.at>=startOfDay(now,-6)&&e.at<=now);
+const lastDark=()=>ledger.findLast(e=>e.state==='dark');
+function duration(now){
+ const start=startOfDay(now);let total=0;
+ for(let i=0;i<ledger.length;i++){
+  const e=ledger[i];if(e.state!=='dark')continue;
+  const end=ledger[i+1]?.at??now;
+  total+=Math.max(0,Math.min(end,now)-Math.max(e.at,start));
+ }
+ return Math.floor(total/1000);
+}
+function formatDuration(seconds){
+ const h=Math.floor(seconds/3600),m=Math.floor(seconds%3600/60),s=seconds%60;
+ return h+'h '+String(m).padStart(2,'0')+'m '+String(s).padStart(2,'0')+'s';
+}
+function renderDuration(){ $('dark-time').textContent=formatDuration(duration(clock())); }
+function render(){
+ const now=clock(),today=startOfDay(now),all=countEvents(now),ordered=[...all].sort((a,b)=>b.at-a.at||b.id.localeCompare(a.id,undefined,{numeric:true}));
+ $('today-count').textContent=all.filter(e=>e.at>=today).length;
+ $('week-total').textContent=all.length+' confirmations in the last 7 days';
+ const bins=Array.from({length:7},(_,i)=>({from:startOfDay(now,i-6),to:startOfDay(now,i-5)}));
+ const counts=bins.map(b=>all.filter(e=>e.at>=b.from&&e.at<b.to).length);
+ const max=Math.max(...counts,12),labels=document.querySelector('.bar-labels');
+ $('bars').replaceChildren();labels.replaceChildren();
+ counts.forEach((n,i)=>{
+  const col=document.createElement('div');col.className='barcol';
+  col.setAttribute('aria-label',dayLabel(bins[i].from)+': '+n+' confirmations');
+  col.innerHTML='<span class="val">'+n+'</span><div class="bar" style="height:'+(n/max*79)+'%"></div>';
+  $('bars').append(col);const l=document.createElement('span');l.textContent=dayLabel(bins[i].from);labels.append(l);
+ });
+ $('recent').innerHTML=ordered.slice(0,4).map(e=>'<div class="event"><span class="check">✓</span><span class="label">Darkness confirmed</span><span class="time">'+(e.at<today?dateLabel(e.at,now)+' · ':'')+fmtTime(e.at)+'</span></div>').join('');
+ const rows=$('period').value==='today'?ordered.filter(e=>e.at>=today):ordered;
+ $('history-body').innerHTML=rows.map(e=>'<tr data-event-id="'+e.id+'"><td>'+dateLabel(e.at,now)+' · '+fmtTime(e.at)+'</td><td>'+device.label+'</td><td>Darkness confirmed</td><td>'+e.recipients.length+' recipients</td></tr>').join('');
+ const state=bright?'Interior light detected':'Darkness confirmed';
+ $('current-state').textContent=state;$('device-state').textContent=state;
+ $('state-dot').classList.toggle('light',bright);
+ $('simulate').textContent=bright?'Close refrigerator':'Open refrigerator';
+ const last=lastDark();
+ $('status-time').textContent=bright?'Waiting for darkness':last?'Last verified '+dateLabel(last.at,now).toLowerCase()+' at '+fmtTime(last.at):'Awaiting verification';
+ renderDuration();
+}
+function view(name){
+ if(!document.getElementById(name)?.classList.contains('view'))return;
+ activeView=name;
+ document.querySelectorAll('.view').forEach(e=>e.classList.toggle('hidden',e.id!==name));
+ document.querySelectorAll('.navmenu button').forEach(e=>{
+   const selected=e.dataset.view===name;e.classList.toggle('active',selected);if(selected)e.setAttribute('aria-current','page');else e.removeAttribute('aria-current');
+ });
+ $('page-title').textContent=name[0].toUpperCase()+name.slice(1);window.scrollTo(0,0);
+}
+document.querySelectorAll('[data-view]').forEach(e=>e.addEventListener('click',()=>view(e.dataset.view)));
+$('period').addEventListener('change',render);
+const audio=new Audio('MI-RLV-05-notification.mp3');audio.preload='auto';audio.volume=.82;
+const queue=[];let current=null,blocked=false,completed=0;
+function audioStatus(){
+ const pending=queue.length+(current?1:0);
+ $('audio-status').textContent=blocked?'Audio unavailable. Use Preview alert to resume '+pending+' queued '+(pending===1?'confirmation':'confirmations')+'.':current?(queue.length?('Playing assurance · '+queue.length+' queued'):'Playing assurance'):(completed?'All queued confirmations played.':'Sound starts after interaction.');
+ $('audio-status').dataset.pending=String(pending);
+ $('audio-status').dataset.completed=String(completed);
+}
+function releaseCurrent(returnToQueue=false){if(current&&returnToQueue)queue.unshift(current);current=null;}
+function pump(){
+ if(current||!queue.length){audioStatus();return}
+ blocked=false;current=queue.shift();audio.currentTime=0;
+ // Called synchronously after a user action for the first item; subsequent
+ // items use the same media element on ended, retaining the ordered queue.
+ audioStatus();
+ const result=audio.play();
+ if(result&&result.catch)result.catch(()=>{releaseCurrent(true);blocked=true;audioStatus()});
+}
+audio.addEventListener('ended',()=>{if(current?.kind==='confirmation')completed++;releaseCurrent();pump()});
+audio.addEventListener('error',()=>{if(current)releaseCurrent(true);blocked=true;audioStatus()});
+function enqueue(event){queue.push({kind:'confirmation',id:event.id});pump()}
+$('sound').addEventListener('click',()=>{if(blocked){pump();return}if(!current&&!queue.length){queue.push({kind:'preview',id:'preview'});pump()}});
+$('dismiss').addEventListener('click',()=>$('notice').classList.remove('visible'));
+$('simulate').addEventListener('click',()=>{
+ bright=!bright;const event=transition(clock(),bright?'bright':'dark');
+ if(bright){$('notice').classList.remove('visible')}
+ else{
+  $('notice-text').textContent='Darkness independently verified at '+fmtTime(event.at)+'.';
+  $('notice-delivery').textContent='Confirmation dispatched to '+event.recipients.length+' household members.';
+  $('notice').classList.add('visible');enqueue(event);
+ }
+ render();
+});
+render();view('overview');audioStatus();
+let dateKey=startOfDay(clock());
+setInterval(()=>{if(startOfDay(clock())!==dateKey){dateKey=startOfDay(clock());render()}else renderDuration()},1000);
+})();
+
+</script></body></html>
+
+
