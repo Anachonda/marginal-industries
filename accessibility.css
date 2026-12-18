@@ -1,0 +1,29 @@
+/* v10.1 — interaction and reflow, no change to brand palette */
+.skip-link{position:fixed;left:12px;top:12px;z-index:10000;transform:translateY(-180%);padding:12px 18px;background:#d0ed45;color:#252923;font-weight:700;text-decoration:none}
+.skip-link:focus{transform:none}
+:where(a,button,summary,select,[tabindex]):focus-visible{outline:3px solid #536919;outline-offset:3px}
+#main-content:focus{outline:none}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.pd-nav a,.header nav a{display:inline-flex;align-items:center;min-height:32px}
+.media-actions button,.media-actions a,.screen-actions button,.screen-actions a{min-height:44px;display:inline-flex;align-items:center;border-color:#82877a}
+.viewer-actions button,.viewer-nav button,.accordion-icon,.sheet-tab,.load-video{border-color:#82877a}
+.viewer-actions button,.viewer-nav button{min-height:44px}
+.sheet-stage:focus-visible{outline-offset:2px}
+.accordion-section,.pd-section{scroll-margin-block-start:18px}
+.pd-film>*,.screen-grid>*,.pd-hero>*,.catalog-card,.film-card{min-width:0}
+.pd-film video{height:auto;display:block}
+.document-row>*,.pd td,.pd th,.doc,.notice,.screen-actions{overflow-wrap:anywhere}
+#dismiss{min-height:44px;min-width:44px}
+@media(max-width:560px){
+  .header nav a{min-height:44px}
+  .pd-nav{gap:4px 16px}
+  .pd-nav a{min-height:44px}
+  .document-row{grid-template-columns:minmax(0,1fr) 54px 54px}
+  .viewer-actions{flex-wrap:wrap}
+  .notice{max-width:calc(100vw - 28px)}
+  .navmenu button{min-height:44px}
+}
+@media(max-width:420px){
+  .main .top{flex-wrap:wrap;gap:8px;align-items:flex-start}
+  .main .top .sample{max-width:100%;white-space:normal}
+}

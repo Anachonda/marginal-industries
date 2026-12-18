@@ -92,17 +92,18 @@ button:focus-visible,select:focus-visible{outline:3px solid #788d12;outline-offs
 <meta name="twitter:image" content="https://marginalindustries.nl/rlv-connect-overview.jpg">
 <meta name="twitter:image:alt" content="MI Connect interactive concept interface">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://marginalindustries.nl/#website","url":"https://marginalindustries.nl/","name":"Marginal Industries","inLanguage":"en"},{"@type":"WebPage","@id":"https://marginalindustries.nl/mi-connect.html#webpage","url":"https://marginalindustries.nl/mi-connect.html","name":"MI Connect — RLV–05","description":"Interactive browser simulation with sample data.","inLanguage":"en","isPartOf":{"@id":"https://marginalindustries.nl/#website"}}]}</script>
+<link rel="stylesheet" href="accessibility.css">
 </head>
-<body><div class="shell"><aside class="nav"><div class="wordmark"><svg class="mi-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><path fill="#252923" d="M4 4h56v56H4z"/><path fill="#f3f2ee" d="M13 46V18h7l12 15 12-15h7v28h-8V30L32 44 21 30v16z"/><path fill="#d0ed45" d="M49 49h7v7h-7z"/></svg><span class="mi-name">MI Connect.</span></div><small>Marginal Industries</small><nav class="navmenu" aria-label="Main navigation"><button data-view="overview" class="active">Overview</button><button data-view="history">History</button><button data-view="devices">Devices</button><button data-view="household">Household</button></nav><div class="mobile-links"><a class="mobile-return" href="rlv-05.html#connect">Back to RLV–05 ↗</a><a href="/#products">Collection ↗</a></div><footer><a class="catalogue-return" href="rlv-05.html#connect">Back to RLV–05 ↗</a><br><a class="catalogue-return" href="/#products">Collection ↗</a><br>Marginal Industries<br>A little more than necessary.</footer></aside><main class="main">
-<header class="top"><div><div class="eyebrow">My home</div><h1 id="page-title">Overview</h1></div><span class="sample">Interactive concept · sample data</span></header>
-<section id="overview" class="view"><div class="hero"><div><div class="eyebrow">Kitchen refrigerator · RLV–05</div><div class="state"><i class="dot" id="state-dot"></i><span id="current-state">Darkness confirmed</span></div><p id="status-time">Last verified today at 14:32:07</p><p style="margin-top:12px;font-size:12px">DarkState™ optical verification</p></div><img class="hero-photo" alt="RLV–05 refrigerator light verifier on a charcoal industrial studio surface" src="rlv.webp"></div>
+<body><a class="skip-link" href="#main-content">Skip to main content</a><div class="shell"><aside class="nav"><div class="wordmark"><svg class="mi-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><path fill="#252923" d="M4 4h56v56H4z"/><path fill="#f3f2ee" d="M13 46V18h7l12 15 12-15h7v28h-8V30L32 44 21 30v16z"/><path fill="#d0ed45" d="M49 49h7v7h-7z"/></svg><span class="mi-name">MI Connect.</span></div><small>Marginal Industries</small><nav class="navmenu" aria-label="Main navigation"><button data-view="overview" class="active">Overview</button><button data-view="history">History</button><button data-view="devices">Devices</button><button data-view="household">Household</button></nav><div class="mobile-links"><a class="mobile-return" href="rlv-05.html#connect">Back to RLV–05 ↗</a><a href="/#products">Collection ↗</a></div><footer><a class="catalogue-return" href="rlv-05.html#connect">Back to RLV–05 ↗</a><br><a class="catalogue-return" href="/#products">Collection ↗</a><br>Marginal Industries<br>A little more than necessary.</footer></aside><main class="main" id="main-content" tabindex="-1">
+<header class="top"><div><div class="eyebrow">My home</div><h1 id="page-title" tabindex="-1">Overview</h1></div><span class="sample">Interactive concept · sample data</span></header>
+<section id="overview" class="view"><div class="hero"><div><div class="eyebrow">Kitchen refrigerator · RLV–05</div><div class="state"><i class="dot" id="state-dot"></i><span id="current-state">Darkness confirmed</span></div><p id="status-time">Last verified today at 14:32:07</p><p style="margin-top:12px;font-size:12px">DarkState™ optical verification</p></div><img width="820" height="550" class="hero-photo" alt="RLV–05 refrigerator light verifier on a charcoal industrial studio surface" src="rlv.webp"></div>
 <div class="grid"><div class="card"><div class="eyebrow">Today</div><div class="metric" id="today-count">8</div><div class="muted">Verified transitions</div></div><div class="card"><div class="eyebrow">Today</div><div class="metric duration-metric" id="dark-time">—</div><div class="muted">Recorded darkness</div></div><div class="card"><div class="eyebrow">Device</div><div class="metric">82%</div><div class="muted">Battery · Wi-Fi connected</div></div></div>
-<div class="twocol"><div class="card"><h2>Verification activity</h2><div class="muted" id="week-total">63 confirmations in the last 7 days</div><div class="bargrid" id="bars" aria-label="Daily verification counts"></div><div class="bar-labels"><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span><span>Mon</span></div></div><div class="card"><h2>Recent confirmations</h2><div id="recent"></div><button class="secondary" style="margin-top:12px" data-view="history">View history</button></div></div>
+<div class="twocol"><div class="card"><h2>Verification activity</h2><div class="muted" id="week-total">63 confirmations in the last 7 days</div><ul id="accessible-counts" class="sr-only" aria-label="Daily verification counts"></ul><div class="bargrid" id="bars" aria-hidden="true"></div><div class="bar-labels" aria-hidden="true"><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span><span>Mon</span></div></div><div class="card"><h2>Recent confirmations</h2><div id="recent"></div><button class="secondary" style="margin-top:12px" data-view="history">View history</button></div></div>
 <div class="card demo"><div><h2 style="margin:0 0 4px">Try a verification</h2><p>Open and close the simulated refrigerator. Each confirmed transition queues the full assurance signal.</p></div><div class="controls"><button class="primary" id="simulate">Open refrigerator</button><button class="secondary" id="sound">Preview alert</button></div><p id="audio-status" role="status" aria-live="polite"></p></div></section>
 <section id="history" class="view hidden"><div class="card"><h2>Darkness verification history</h2><div class="filter"><label for="period">Period</label><select id="period"><option value="all">Last 7 days</option><option value="today">Today</option></select></div><div class="tablewrap"><table><thead><tr><th>Time</th><th>Device</th><th>Verification</th><th>Delivery</th></tr></thead><tbody id="history-body"></tbody></table></div></div></section>
-<section id="devices" class="view hidden"><div class="card"><h2>Kitchen refrigerator</h2><div class="device-row"><img class="device-photo" src="rlv.webp" alt="Approved RLV–05 product photograph"/><div class="details"><dl><dt>Product</dt><dd>Refrigerator Light Verifier · RLV–05</dd><dt>Connection</dt><dd>Wi-Fi · Connected</dd><dt>Battery</dt><dd>82%</dd><dt>Charging</dt><dd>USB-C / compatible wireless pad / APR–04 charging zone</dd><dt>Mounting</dt><dd>Magnetic rear attachment</dd><dt>Optical state</dt><dd id="device-state">Darkness confirmed</dd></dl></div></div></div><p class="footnote">Browser simulation — no actual Wi-Fi device, cloud account or native application is connected. Future MI product families can be added to the platform. This concept demonstrates RLV–05 only.</p></section>
+<section id="devices" class="view hidden"><div class="card"><h2>Kitchen refrigerator</h2><div class="device-row"><img loading="lazy" width="820" height="550" class="device-photo" src="rlv.webp" alt="Approved RLV–05 product photograph"/><div class="details"><dl><dt>Product</dt><dd>Refrigerator Light Verifier · RLV–05</dd><dt>Connection</dt><dd>Wi-Fi · Connected</dd><dt>Battery</dt><dd>82%</dd><dt>Charging</dt><dd>USB-C / compatible wireless pad / APR–04 charging zone</dd><dt>Mounting</dt><dd>Magnetic rear attachment</dd><dt>Optical state</dt><dd id="device-state">Darkness confirmed</dd></dl></div></div></div><p class="footnote">Browser simulation — no actual Wi-Fi device, cloud account or native application is connected. Future MI product families can be added to the platform. This concept demonstrates RLV–05 only.</p></section>
 <section id="household" class="view hidden"><div class="card"><h2>Confirmation recipients</h2><p class="muted">Every independently verified transition is delivered to all registered household members.</p><div class="member"><div class="avatar">A</div><div><h3>Alex Morgan</h3><p class="muted">Household administrator</p></div><span class="status">Receiving</span></div><div class="member"><div class="avatar">J</div><div><h3>Jamie Morgan</h3><p class="muted">Household member</p></div><span class="status">Receiving</span></div></div><p class="footnote">Sample household. A real operating system's notification permissions would always apply.</p></section>
-</main></div><aside class="notice" id="notice" role="status" aria-live="polite"><button id="dismiss" aria-label="Dismiss this demo notification">×</button><div class="eyebrow">MI Connect · RLV–05</div><strong>Refrigerator light extinguished.</strong><p id="notice-text">Darkness independently verified.</p><p id="notice-delivery">Confirmation dispatched to 2 household members.</p></aside>
+</main></div><aside class="notice" id="notice" aria-label="Verification notification"><button id="dismiss" aria-label="Dismiss this demo notification">×</button><div class="eyebrow">MI Connect · RLV–05</div><strong>Refrigerator light extinguished.</strong><p id="notice-text">Darkness independently verified.</p><p id="notice-delivery">Confirmation dispatched to 2 household members.</p></aside><div role="status" aria-live="polite" aria-atomic="true" id="notice-announcement" class="sr-only"></div>
 <script>
 /* MI Connect v9.1 — local concept simulator, not a connected cloud application.
    The transition ledger is the sole source of verified duration, event counts,
@@ -160,6 +161,7 @@ function render(){
  $('week-total').textContent=all.length+' confirmations in the last 7 days';
  const bins=Array.from({length:7},(_,i)=>({from:startOfDay(now,i-6),to:startOfDay(now,i-5)}));
  const counts=bins.map(b=>all.filter(e=>e.at>=b.from&&e.at<b.to).length);
+ $('accessible-counts').replaceChildren(...counts.map((n,i)=>{const li=document.createElement('li');li.textContent=dayLabel(bins[i].from)+': '+n+' confirmations';return li}));
  const max=Math.max(...counts,12),labels=document.querySelector('.bar-labels');
  $('bars').replaceChildren();labels.replaceChildren();
  counts.forEach((n,i)=>{
@@ -179,14 +181,14 @@ function render(){
  $('status-time').textContent=bright?'Waiting for darkness':last?'Last verified '+dateLabel(last.at,now).toLowerCase()+' at '+fmtTime(last.at):'Awaiting verification';
  renderDuration();
 }
-function view(name){
+function view(name,moveFocus=true){
  if(!document.getElementById(name)?.classList.contains('view'))return;
  activeView=name;
  document.querySelectorAll('.view').forEach(e=>e.classList.toggle('hidden',e.id!==name));
  document.querySelectorAll('.navmenu button').forEach(e=>{
    const selected=e.dataset.view===name;e.classList.toggle('active',selected);if(selected)e.setAttribute('aria-current','page');else e.removeAttribute('aria-current');
  });
- $('page-title').textContent=name[0].toUpperCase()+name.slice(1);window.scrollTo(0,0);
+ $('page-title').textContent=name[0].toUpperCase()+name.slice(1);window.scrollTo(0,0);if(moveFocus)$('page-title').focus({preventScroll:true});
 }
 document.querySelectorAll('[data-view]').forEach(e=>e.addEventListener('click',()=>view(e.dataset.view)));
 $('period').addEventListener('change',render);
@@ -212,18 +214,18 @@ audio.addEventListener('ended',()=>{if(current?.kind==='confirmation')completed+
 audio.addEventListener('error',()=>{if(current)releaseCurrent(true);blocked=true;audioStatus()});
 function enqueue(event){queue.push({kind:'confirmation',id:event.id});pump()}
 $('sound').addEventListener('click',()=>{if(blocked){pump();return}if(!current&&!queue.length){queue.push({kind:'preview',id:'preview'});pump()}});
-$('dismiss').addEventListener('click',()=>$('notice').classList.remove('visible'));
+$('dismiss').addEventListener('click',()=>{$('notice').classList.remove('visible');if(activeView==='overview')$('simulate').focus();else $('page-title').focus();});
 $('simulate').addEventListener('click',()=>{
  bright=!bright;const event=transition(clock(),bright?'bright':'dark');
  if(bright){$('notice').classList.remove('visible')}
  else{
   $('notice-text').textContent='Darkness independently verified at '+fmtTime(event.at)+'.';
   $('notice-delivery').textContent='Confirmation dispatched to '+event.recipients.length+' household members.';
-  $('notice').classList.add('visible');enqueue(event);
+  $('notice').classList.add('visible');$('notice-announcement').textContent=$('notice-text').textContent+' '+$('notice-delivery').textContent;enqueue(event);
  }
  render();
 });
-render();view('overview');audioStatus();
+render();view('overview',false);audioStatus();
 let dateKey=startOfDay(clock());
 setInterval(()=>{if(startOfDay(clock())!==dateKey){dateKey=startOfDay(clock());render()}else renderDuration()},1000);
 })();
