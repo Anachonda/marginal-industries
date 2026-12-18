@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://marginalindustries.nl/</loc>
+  </url>
+  <url>
+    <loc>https://marginalindustries.nl/pcs-01.html</loc>
+  </url>
+  <url>
+    <loc>https://marginalindustries.nl/pdb-02.html</loc>
+  </url>
+  <url>
+    <loc>https://marginalindustries.nl/pcr-03.html</loc>
+  </url>
+  <url>
+    <loc>https://marginalindustries.nl/apr-04.html</loc>
+  </url>
+  <url>
+    <loc>https://marginalindustries.nl/rlv-05.html</loc>
+  </url>
+  <url>
+    <loc>https://marginalindustries.nl/mi-connect.html</loc>
+  </url>
+  <url>
+    <loc>https://marginalindustries.nl/film-pcs-01.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://marginalindustries.nl/MI-PCS-01-film-poster.png</video:thumbnail_loc>
+      <video:title>Paperclip Straightener — Operational study</video:title>
+      <video:description>Follow the manual feed and roller mechanism from a formed paperclip to a straight length of wire.</video:description>
+      <video:content_loc>https://marginalindustries.nl/MI-PCS-01-product-demonstration.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://marginalindustries.nl/film-pdb-02.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://marginalindustries.nl/MI-PDB-02-film-poster.png</video:thumbnail_loc>
+      <video:title>Portable Doorbell — Operational study</video:title>
+      <video:description>An operating study of temporary doorframe mounting, activation and the proposed frame-coupled chime.</video:description>
+      <video:content_loc>https://marginalindustries.nl/MI-PDB-02-product-demonstration.mp4</video:content_loc>
+      <video:duration>26</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://marginalindustries.nl/film-pcr-03.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://marginalindustries.nl/MI-PCR-03-film-poster.png</video:thumbnail_loc>
+      <video:title>Popcorn Reverter — Operational study</video:title>
+      <video:description>An illustrated operating sequence for the proposed recovery of expanded popcorn into a nominal kernel profile.</video:description>
+      <video:content_loc>https://marginalindustries.nl/MI-PCR-03-product-demonstration.mp4</video:content_loc>
+      <video:duration>34</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://marginalindustries.nl/film-apr-04.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://marginalindustries.nl/MI-APR-04-film-poster.png</video:thumbnail_loc>
+      <video:title>Adaptive Paper Roll Holder — Operational study</video:title>
+      <video:description>Observe how personal roll orientation is registered and recalled, with automatic carrier rotation and solar power.</video:description>
+      <video:content_loc>https://marginalindustries.nl/MI-APR-04-product-demonstration.mp4</video:content_loc>
+      <video:duration>44</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://marginalindustries.nl/film-rlv-05.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://marginalindustries.nl/MI-RLV-05-film-poster.png</video:thumbnail_loc>
+      <video:title>Refrigerator Light Verifier — Operational study</video:title>
+      <video:description>Follow a refrigerator closure, optical darkness verification, a household notification and the proposed charging methods.</video:description>
+      <video:content_loc>https://marginalindustries.nl/MI-RLV-05-product-demonstration.mp4</video:content_loc>
+      <video:duration>40</video:duration>
+    </video:video>
+  </url>
+</urlset>
