@@ -1,0 +1,147 @@
+[
+  {
+    "id": 0,
+    "name": "FrameField Standard",
+    "file": "00-FrameField-Standard.wav",
+    "collection": "Residential"
+  },
+  {
+    "id": 1,
+    "name": "Door Knock",
+    "file": "01-Door-Knock.wav",
+    "collection": "Residential"
+  },
+  {
+    "id": 2,
+    "name": "Residential No. 01",
+    "file": "02-Residential-No.-01.wav",
+    "collection": "Residential"
+  },
+  {
+    "id": 3,
+    "name": "Continental",
+    "file": "03-Continental.wav",
+    "collection": "Residential"
+  },
+  {
+    "id": 4,
+    "name": "Institutional No. 02",
+    "file": "04-Institutional-No.-02.wav",
+    "collection": "Architectural"
+  },
+  {
+    "id": 5,
+    "name": "Municipal",
+    "file": "05-Municipal.wav",
+    "collection": "Architectural"
+  },
+  {
+    "id": 6,
+    "name": "Heritage No. 01",
+    "file": "06-Heritage-No.-01.wav",
+    "collection": "Architectural"
+  },
+  {
+    "id": 7,
+    "name": "Night Entry",
+    "file": "07-Night-Entry.wav",
+    "collection": "Architectural"
+  },
+  {
+    "id": 8,
+    "name": "Courtesy Knock",
+    "file": "08-Courtesy-Knock.wav",
+    "collection": "Percussive",
+    "score": [
+      [
+        0,
+        0.54,
+        1
+      ],
+      [
+        295,
+        0.47,
+        0
+      ]
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Formal Knock",
+    "file": "09-Formal-Knock.wav",
+    "collection": "Percussive",
+    "score": [
+      [
+        0,
+        0.91,
+        2
+      ],
+      [
+        340,
+        0.91,
+        0
+      ],
+      [
+        680,
+        0.91,
+        1
+      ]
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Urgent Knock",
+    "file": "10-Urgent-Knock.wav",
+    "collection": "Percussive",
+    "score": [
+      [
+        0,
+        1.14,
+        0
+      ],
+      [
+        141,
+        1.15,
+        2
+      ],
+      [
+        275,
+        1.12,
+        1
+      ],
+      [
+        415,
+        1.15,
+        0
+      ],
+      [
+        550,
+        1.2,
+        2
+      ]
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Hesitant Knock",
+    "file": "11-Hesitant-Knock.wav",
+    "collection": "Percussive",
+    "score": [
+      [
+        0,
+        0.48,
+        1
+      ],
+      [
+        244,
+        0.41,
+        0
+      ],
+      [
+        1050,
+        0.61,
+        2
+      ]
+    ]
+  }
+]
