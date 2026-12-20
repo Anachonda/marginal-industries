@@ -16,3 +16,5 @@
 
 /* v10: allow the additional film/transcript link to wrap on narrow screens. */
 .media-actions{flex-wrap:wrap}
+
+.sound-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px) auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid #d5d6cd}.sound-row audio{width:100%;min-width:0}.sound-row a{color:inherit}@media(max-width:620px){.sound-row{grid-template-columns:minmax(0,1fr) auto}.sound-row audio{grid-column:1/-1;grid-row:2}}
